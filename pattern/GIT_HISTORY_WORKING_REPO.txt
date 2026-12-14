@@ -1,0 +1,6 @@
+c2ad042 2026-12-14 16:10:45 -0500 Phase C: referee round 2 PASS; required edits (A11 threshold disclosure, counts, saturation, Tier B sub-threshold V2 check)
+bbc34d0 2026-12-14 15:54:36 -0500 Referee round 1 report (FAIL) and its injection check
+8aa86b0 2026-12-14 15:54:23 -0500 Phase C round-1 fixes: A10 analysis-limit censoring + limited injections, A11 vsini-matched V2 for all candidates, survivor code, wording
+1a486f6 2026-12-14 15:22:40 -0500 Phase C RESULT: no fission-pattern dwarf in GALAH DR4 (0/27,097 eligible Tier A); 183 heavy-element-rich dwarfs all natural
+d99eb7e 2026-12-14 15:04:47 -0500 Phase C: null, controls C1-C3, injections C4 (before survey)
+62fe5aa 2026-12-14 14:53:58 -0500 Phase C FREEZE_PATTERN: GALAH DR4 heavy-element pattern search (fission vs s/r), controls, templates, code; before any abundance value

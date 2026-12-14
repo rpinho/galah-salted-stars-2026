@@ -1,0 +1,9 @@
+galah/
+__pycache__/
+.pytest_cache/
+.venv/
+pattern/work/*.parquet
+!pattern/work/controls_scores.parquet
+!pattern/work/survey_cands_classified.parquet
+pattern/work/spec_cache/
+pattern/work/vet*/

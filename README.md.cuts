@@ -1,0 +1,7 @@
+README.md is repo science markdown: plain claims with numbers and links.
+- "AI agents (Claude) did the analysis; I directed it." <- ham_flares_1212 / bermuda-triangle-shipping-2026 / vasco-possi README Credits line (his published repo text)
+- "It is not peer-reviewed." / "What this is and isn't" / "What we found" / "Files" / "Reproduce" / "Credits" structure <- bermuda-triangle-shipping-2026, vasco-possi-transient-tests-2026, enceladus-inms-methanogenesis-2026 READMEs
+- "The question: ..." opening <- bermuda / vasco README
+- "Its reports are in `pattern/referee/`." <- vasco README
+- "I think they are artefacts" <- "I think" is his measured uncertainty marker (VOICE.md rule on owning uncertainty)
+- Everything else: numbers and claims from pattern/RESULT.md (final, after referee round 2) and pattern/AMENDMENTS_PATTERN.md; no idioms, no invented stakes, no hype.

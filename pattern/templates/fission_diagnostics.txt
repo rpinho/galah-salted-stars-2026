@@ -1,0 +1,13 @@
+U235: CFY(N-14)=0.000e+00 < parent C-14 contrib 1.578e-06 -> parent decay treated as NOT included
+U235: negative feed Tc-99 -2.000e-06; clipped to 0
+U235: negative feed Nb-95 -3.900e-05; clipped to 0
+U235: t=10 y total atoms/fission 2.003394 vs t=0 2.003394 (should match, alpha decays excepted)
+U235: t=1000 y total atoms/fission 2.003394 vs t=0 2.003394 (should match, alpha decays excepted)
+U235: sum_A max_Z CFY = 2.0032 ; sum of feeds = 2.0034 (both ~2 products per fission)
+Pu239: CFY(N-14)=0.000e+00 < parent C-14 contrib 3.010e-06 -> parent decay treated as NOT included
+Pu239: negative feed In-115 -1.180e-06; clipped to 0
+Pu239: negative feed Tc-99 -2.000e-06; clipped to 0
+Pu239: negative feed Nb-95 -2.500e-05; clipped to 0
+Pu239: t=10 y total atoms/fission 2.002221 vs t=0 2.002221 (should match, alpha decays excepted)
+Pu239: t=1000 y total atoms/fission 2.002221 vs t=0 2.002221 (should match, alpha decays excepted)
+Pu239: sum_A max_Z CFY = 2.0006 ; sum of feeds = 2.0022 (both ~2 products per fission)

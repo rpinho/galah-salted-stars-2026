@@ -1,0 +1,12 @@
+Copyright (c) 2026 Ricardo Pinho
+
+The original code, text, figures and derived tables in this repository are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Exceptions:
+- The GALAH DR4 catalogue and spectra (downloaded by fetch_data.sh and the vetting scripts, not included) are public
+  data of the GALAH survey (Buder et al. 2025); cite GALAH DR4 if you use them.
+- pattern/templates/raw/ holds fission yields from the IAEA Nuclear Data Services LiveChart API (JEFF-3.1.1) and ground
+  states from IAEA/ENSDF; cite the IAEA if you use them.
+- pattern/controls/ star lists are compiled from published catalogues (Renson & Manfroid 2009, Escorza et al. 2026,
+  JINAbase and the papers listed in each file's reference column).

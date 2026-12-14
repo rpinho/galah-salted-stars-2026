@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "Salted stars in GALAH DR4: a pre-registered search of F8-K dwarfs for a fission-product heavy-element pattern"
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+license: CC-BY-4.0
+date-released: 2026-12-14
+version: "1.0"
+repository-code: "https://github.com/rpinho/galah-salted-stars-2026"
+keywords: [technosignatures, SETI, GALAH, stellar abundances, neutron-capture elements, barium stars, fission products, pre-registration]
