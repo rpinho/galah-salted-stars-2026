@@ -3,7 +3,7 @@
 Facts any announcement may use. Nothing else. No post on X without Ricardo's approval.
 
 - Repo: https://github.com/rpinho/galah-salted-stars-2026
-- DOI: (added after the Zenodo deposit)
+- DOI: 10.5281/zenodo.25212322 (version), concept DOI 10.5281/zenodo.25212321; https://doi.org/10.5281/zenodo.25212322
 - What: a pre-registered search of GALAH DR4 dwarfs (4600-6000 K, F8 to K5) for a heavy-element pattern that looks
   like fission products (Whitmire & Wright 1980's "salted star" idea), against natural s- and r-process patterns.
 - Testable: 27,097 of 210,477 clean-fit dwarfs (13%) have enough heavy elements for the fission test, plus 2,259 of

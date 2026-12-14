@@ -1,5 +1,7 @@
 # Salted stars in GALAH DR4: do any dwarfs show a fission-product heavy-element pattern?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25212322.svg)](https://doi.org/10.5281/zenodo.25212322)
+
 The question: Whitmire & Wright (1980) suggested that a civilization could dump fission waste into its star, which
 would then show heavy elements in a pattern no natural process makes. Do any main-sequence dwarfs in GALAH DR4 show
 such a pattern, once ordinary explanations are taken out? The ordinary explanations are barium/CH dwarfs (s-process
